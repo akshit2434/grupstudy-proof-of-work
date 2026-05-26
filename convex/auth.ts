@@ -64,7 +64,7 @@ const emailProvider = Resend({
   from: process.env.AUTH_EMAIL_FROM ?? "grupstudy demo <no-reply@example.com>",
   async sendVerificationRequest({ identifier: to, provider, url }) {
     const appOrigin = process.env.SITE_URL ?? new URL(url).origin;
-    const avatarUrl = new URL("/sprites/avatars/avatar-ivy/frames/idle_01.png", appOrigin).toString();
+    const avatarUrl = new URL("/sprites/avatars/avatar-a/frames/idle_01.png", appOrigin).toString();
     const verificationUrl = new URL(url);
     verificationUrl.searchParams.set("email", to);
     const verificationLink = verificationUrl.toString();

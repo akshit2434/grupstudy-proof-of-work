@@ -50,8 +50,8 @@ const tagColors = ["#ffd166", "#7fc8b6", "#f0a06d", "#b784d7", "#6f8fcf", "#e86f
 const roomTtlMs = 24 * 60 * 60 * 1000;
 const roomFriendInviteTtlMs = 30 * 60 * 1000;
 const roomFriendNudgeCooldownMs = 12 * 1000;
-const defaultAvatarPack = "avatar-ivy";
-const avatarPacks = ["avatar-ivy", "avatar-milo", "avatar-adrian", "avatar-nora"] as const;
+const defaultAvatarPack = "avatar-a";
+const avatarPacks = ["avatar-a", "avatar-b", "avatar-c", "avatar-d"] as const;
 
 function normalizeAvatarPack(value: string | undefined) {
   const trimmed = value?.trim().slice(0, 48);

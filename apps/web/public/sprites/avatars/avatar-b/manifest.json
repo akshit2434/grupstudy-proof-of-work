@@ -1,0 +1,277 @@
+{
+  "pack": "avatar-b",
+  "frameSize": null,
+  "normalizedSheet": null,
+  "rows": [
+    {
+      "key": "idle",
+      "frameSize": [
+        511,
+        510
+      ],
+      "sourceBoxes": [
+        [
+          0,
+          0,
+          511,
+          510
+        ],
+        [
+          513,
+          0,
+          1024,
+          510
+        ],
+        [
+          0,
+          513,
+          511,
+          1023
+        ],
+        [
+          513,
+          513,
+          1024,
+          1023
+        ],
+        [
+          0,
+          1026,
+          511,
+          1536
+        ],
+        [
+          513,
+          1026,
+          1024,
+          1536
+        ]
+      ],
+      "frames": [
+        "assets/sprites/avatars/avatar-b/frames/idle_01.png",
+        "assets/sprites/avatars/avatar-b/frames/idle_02.png",
+        "assets/sprites/avatars/avatar-b/frames/idle_03.png",
+        "assets/sprites/avatars/avatar-b/frames/idle_04.png",
+        "assets/sprites/avatars/avatar-b/frames/idle_05.png",
+        "assets/sprites/avatars/avatar-b/frames/idle_06.png"
+      ],
+      "gif": "assets/sprites/avatars/avatar-b/gifs/idle.gif"
+    },
+    {
+      "key": "reading",
+      "frameSize": [
+        511,
+        510
+      ],
+      "sourceBoxes": [
+        [
+          0,
+          0,
+          511,
+          510
+        ],
+        [
+          513,
+          0,
+          1024,
+          510
+        ],
+        [
+          0,
+          513,
+          511,
+          1023
+        ],
+        [
+          513,
+          513,
+          1024,
+          1023
+        ],
+        [
+          0,
+          1026,
+          511,
+          1536
+        ],
+        [
+          513,
+          1026,
+          1024,
+          1536
+        ]
+      ],
+      "frames": [
+        "assets/sprites/avatars/avatar-b/frames/reading_01.png",
+        "assets/sprites/avatars/avatar-b/frames/reading_02.png",
+        "assets/sprites/avatars/avatar-b/frames/reading_03.png",
+        "assets/sprites/avatars/avatar-b/frames/reading_04.png",
+        "assets/sprites/avatars/avatar-b/frames/reading_05.png",
+        "assets/sprites/avatars/avatar-b/frames/reading_06.png"
+      ],
+      "gif": "assets/sprites/avatars/avatar-b/gifs/reading.gif"
+    },
+    {
+      "key": "coding_work",
+      "frameSize": [
+        510,
+        511
+      ],
+      "sourceBoxes": [
+        [
+          0,
+          0,
+          510,
+          511
+        ],
+        [
+          513,
+          0,
+          1023,
+          511
+        ],
+        [
+          1026,
+          0,
+          1536,
+          511
+        ],
+        [
+          0,
+          513,
+          510,
+          1024
+        ],
+        [
+          513,
+          513,
+          1023,
+          1024
+        ],
+        [
+          1026,
+          513,
+          1536,
+          1024
+        ]
+      ],
+      "frames": [
+        "assets/sprites/avatars/avatar-b/frames/coding_work_01.png",
+        "assets/sprites/avatars/avatar-b/frames/coding_work_02.png",
+        "assets/sprites/avatars/avatar-b/frames/coding_work_03.png",
+        "assets/sprites/avatars/avatar-b/frames/coding_work_04.png",
+        "assets/sprites/avatars/avatar-b/frames/coding_work_05.png",
+        "assets/sprites/avatars/avatar-b/frames/coding_work_06.png"
+      ],
+      "gif": "assets/sprites/avatars/avatar-b/gifs/coding_work.gif"
+    },
+    {
+      "key": "eating",
+      "frameSize": [
+        510,
+        511
+      ],
+      "sourceBoxes": [
+        [
+          0,
+          0,
+          510,
+          511
+        ],
+        [
+          513,
+          0,
+          1023,
+          511
+        ],
+        [
+          1026,
+          0,
+          1536,
+          511
+        ],
+        [
+          0,
+          513,
+          510,
+          1024
+        ],
+        [
+          513,
+          513,
+          1023,
+          1024
+        ],
+        [
+          1026,
+          513,
+          1536,
+          1024
+        ]
+      ],
+      "frames": [
+        "assets/sprites/avatars/avatar-b/frames/eating_01.png",
+        "assets/sprites/avatars/avatar-b/frames/eating_02.png",
+        "assets/sprites/avatars/avatar-b/frames/eating_03.png",
+        "assets/sprites/avatars/avatar-b/frames/eating_04.png",
+        "assets/sprites/avatars/avatar-b/frames/eating_05.png",
+        "assets/sprites/avatars/avatar-b/frames/eating_06.png"
+      ],
+      "gif": "assets/sprites/avatars/avatar-b/gifs/eating.gif"
+    },
+    {
+      "key": "offline",
+      "frameSize": [
+        511,
+        510
+      ],
+      "sourceBoxes": [
+        [
+          0,
+          0,
+          511,
+          510
+        ],
+        [
+          513,
+          0,
+          1024,
+          510
+        ],
+        [
+          0,
+          513,
+          511,
+          1023
+        ],
+        [
+          513,
+          513,
+          1024,
+          1023
+        ],
+        [
+          0,
+          1026,
+          511,
+          1536
+        ],
+        [
+          513,
+          1026,
+          1024,
+          1536
+        ]
+      ],
+      "frames": [
+        "assets/sprites/avatars/avatar-b/frames/offline_01.png",
+        "assets/sprites/avatars/avatar-b/frames/offline_02.png",
+        "assets/sprites/avatars/avatar-b/frames/offline_03.png",
+        "assets/sprites/avatars/avatar-b/frames/offline_04.png",
+        "assets/sprites/avatars/avatar-b/frames/offline_05.png",
+        "assets/sprites/avatars/avatar-b/frames/offline_06.png"
+      ],
+      "gif": "assets/sprites/avatars/avatar-b/gifs/offline.gif"
+    }
+  ]
+}

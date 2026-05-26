@@ -25,7 +25,7 @@ Most remote study or coworking tools either feel too empty or too demanding. I w
 - Lightweight room notes and personal notes
 - Invite-based room access and friend-oriented room recovery flows
 - Desktop companion pet with transparent always-on-top behavior and quick timer controls
-- Sanitized demo sprite packs plus a small sprite export/stabilization toolchain
+- Custom avatar sprite packs plus a small sprite export/stabilization toolchain
 
 ## Tech Stack
 
@@ -45,7 +45,7 @@ Most remote study or coworking tools either feel too empty or too demanding. I w
 - `convex`: realtime backend for rooms, presence, notes, auth, and invites
 - `packages/core`: shared room/timer/identity rules used across surfaces
 - `tools`: sprite pipeline helpers for parsing sheets, exporting packs, and stabilizing frames
-- `assets/demo-sprites`: sanitized generated source sheets used to replace private art in this public repo
+- `assets/sprites`: source sheets, experiments, and pipeline artifacts that feed the runtime avatar packs
 
 ## Interesting Technical Decisions
 
@@ -89,18 +89,29 @@ Most remote study or coworking tools either feel too empty or too demanding. I w
 
 ## Known Rough Edges
 
-- This repo ships with sanitized demo sprites, not the original private source art.
 - The bundled audio track is a silent placeholder so the player UI remains wired without shipping third-party binaries.
 - The auth email flow is wired for real providers, but the default sender/domain values are placeholders.
 - The original private git history, internal launch docs, and production deployment notes were intentionally not published.
 - Some flows are clearly product explorations rather than finished UX.
 
-## Screenshots / GIF Placeholders
+## Screenshots / GIFs
 
-- `docs/media/room-overview.gif` — main web room walkthrough
-- `docs/media/desktop-companion.png` — floating desktop pet and quick controls
-- `docs/media/sprite-pipeline.png` — demo sprite sheets plus exported frame packs
+### Guest-first room flow
+
+![Guest-first room flow](docs/media/room-overview.gif)
+
+### Shared presence, timers, statuses, and notes
+
+![Room overview](docs/media/room-overview.png)
+
+### Desktop companion pet
+
+![Desktop companion](docs/media/desktop-companion.png)
+
+### Sprite pipeline
+
+![Sprite pipeline](docs/media/sprite-pipeline.png)
 
 ## Public Repo Notes
 
-This public version is meant to show product thinking, UI systems work, realtime room mechanics, the desktop companion concept, and the sprite pipeline. It is intentionally presented as a proof-of-work artifact rather than a production-ready app.
+This public version is meant to show product thinking, UI systems work, realtime room mechanics, the desktop companion concept, and the sprite pipeline. It intentionally keeps the proof-of-work story intact while stripping out private history, internal context, and deployment details that did not belong in a public artifact.

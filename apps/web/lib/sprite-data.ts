@@ -5,7 +5,7 @@ export type SpriteMode =
   | "eating"
   | "offline";
 
-export type AvatarPackId = "avatar-ivy" | "avatar-milo" | "avatar-adrian" | "avatar-nora";
+export type AvatarPackId = "avatar-a" | "avatar-b" | "avatar-c" | "avatar-d";
 
 type SpritePlayback = {
   holdFrame: number;
@@ -40,32 +40,32 @@ type SpriteAnimationTemplate = Omit<SpriteAnimation, "packId" | "frames" | "gif"
   frameFiles: string[];
 };
 
-export const defaultAvatarPack: AvatarPackId = "avatar-ivy";
+export const defaultAvatarPack: AvatarPackId = "avatar-a";
 export const defaultSpriteMode: SpriteMode = "idle";
 
 export const avatarPacks: AvatarPack[] = [
   {
-    id: "avatar-ivy",
-    label: "Ivy",
-    description: "Blue cardigan, tidy notebook, warm study-room style.",
+    id: "avatar-a",
+    label: "Aster",
+    description: "Long straight hair, waistcoat top, denim study style.",
     accent: "#4f79b4",
   },
   {
-    id: "avatar-milo",
-    label: "Milo",
+    id: "avatar-b",
+    label: "Vale",
     description: "Green hoodie, round glasses, relaxed campus style.",
     accent: "#3f7f5f",
   },
   {
-    id: "avatar-adrian",
-    label: "Adrian",
+    id: "avatar-c",
+    label: "Jun",
     description: "White shirt, glasses, khaki pants, focused study-room style.",
     accent: "#4f79b4",
   },
   {
-    id: "avatar-nora",
-    label: "Nora",
-    description: "Pink cardigan, wavy hair, calm study-room style.",
+    id: "avatar-d",
+    label: "Lumi",
+    description: "Pink lace dress, long wavy hair, calm study-room style.",
     accent: "#e7a3b4",
   },
 ];

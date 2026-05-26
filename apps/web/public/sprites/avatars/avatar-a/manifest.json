@@ -1,0 +1,429 @@
+{
+  "pack": "avatar-a",
+  "label": "Aanya",
+  "source": "user-transparent-pngs-2026-05-11",
+  "notes": "Aanya coding sheet is used for coding_work.",
+  "frameCountPerAnimation": 6,
+  "animations": [
+    {
+      "key": "idle",
+      "frames": [
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/idle_01.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            149,
+            32,
+            328,
+            481
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/idle_02.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            149,
+            33,
+            328,
+            482
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/idle_03.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            148,
+            32,
+            328,
+            481
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/idle_04.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            149,
+            32,
+            328,
+            482
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/idle_05.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            148,
+            31,
+            328,
+            481
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/idle_06.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            148,
+            32,
+            328,
+            482
+          ]
+        }
+      ],
+      "gif": "public/sprites/avatars/avatar-a/gifs/idle.gif"
+    },
+    {
+      "key": "reading",
+      "frames": [
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/reading_01.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            18,
+            351,
+            492
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/reading_02.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            18,
+            350,
+            492
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/reading_03.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            0,
+            349,
+            495
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/reading_04.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            145,
+            16,
+            350,
+            492
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/reading_05.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            16,
+            350,
+            494
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/reading_06.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            16,
+            350,
+            494
+          ]
+        }
+      ],
+      "gif": "public/sprites/avatars/avatar-a/gifs/reading.gif"
+    },
+    {
+      "key": "coding_work",
+      "frames": [
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/coding_work_01.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            57,
+            38,
+            440,
+            479
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/coding_work_02.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            58,
+            43,
+            440,
+            475
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/coding_work_03.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            56,
+            42,
+            440,
+            475
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/coding_work_04.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            54,
+            35,
+            440,
+            478
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/coding_work_05.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            55,
+            40,
+            442,
+            477
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/coding_work_06.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            57,
+            35,
+            439,
+            478
+          ]
+        }
+      ],
+      "gif": "public/sprites/avatars/avatar-a/gifs/coding_work.gif"
+    },
+    {
+      "key": "eating",
+      "frames": [
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/eating_01.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            61,
+            38,
+            455,
+            481
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/eating_02.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            61,
+            38,
+            456,
+            481
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/eating_03.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            61,
+            36,
+            453,
+            481
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/eating_04.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            60,
+            38,
+            452,
+            482
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/eating_05.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            60,
+            38,
+            456,
+            481
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/eating_06.png",
+          "size": [
+            510,
+            511
+          ],
+          "alphaBounds": [
+            61,
+            38,
+            456,
+            482
+          ]
+        }
+      ],
+      "gif": "public/sprites/avatars/avatar-a/gifs/eating.gif"
+    },
+    {
+      "key": "offline",
+      "frames": [
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/offline_01.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            143,
+            33,
+            324,
+            497
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/offline_02.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            35,
+            322,
+            495
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/offline_03.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            143,
+            32,
+            324,
+            498
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/offline_04.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            33,
+            322,
+            497
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/offline_05.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            143,
+            34,
+            323,
+            496
+          ]
+        },
+        {
+          "path": "public/sprites/avatars/avatar-a/frames/offline_06.png",
+          "size": [
+            511,
+            510
+          ],
+          "alphaBounds": [
+            144,
+            32,
+            322,
+            496
+          ]
+        }
+      ],
+      "gif": "public/sprites/avatars/avatar-a/gifs/offline.gif"
+    }
+  ]
+}
