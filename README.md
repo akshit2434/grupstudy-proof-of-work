@@ -106,7 +106,7 @@ Most remote study or coworking tools either feel too empty or too demanding. I w
 
 ### Desktop companion pet
 
-![Desktop companion](docs/media/desktop-companion.png)
+![Desktop companion](docs/media/desktop-companion.png) 
 
 ### Sprite pipeline
 
