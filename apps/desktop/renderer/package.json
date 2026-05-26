@@ -1,0 +1,10 @@
+{
+  "name": "@grupstudy/desktop-renderer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "tsc --noEmit"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "grupstudy",
+  "version": "0.1.0",
+  "description": "Guest-first shared focus rooms with presence, timers, notes, and a tiny desktop companion.",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/desktop/renderer"
+  ],
+  "main": "apps/desktop/electron/main.js",
+  "scripts": {
+    "dev": "node scripts/check-env.mjs --target=local && node scripts/dev.mjs",
+    "web:dev": "node scripts/check-env.mjs --target=local && NEXT_PUBLIC_APP_ENV=local bun --cwd apps/web dev",
+    "web:build": "node scripts/check-env.mjs && bun --cwd apps/web build",
+    "desktop:dev": "node apps/desktop/electron/dev.js",
+    "desktop:build:web": "node apps/desktop/electron/build-web.js",
+    "desktop:pack": "bun run desktop:build:web && electron-builder --dir",
+    "desktop:dist": "bun run desktop:build:web && electron-builder",
+    "test:all": "bun run lint && bun run test && bun run test:py && bun run build && bun run test:desktop",
+    "test:desktop": "bun run desktop:build:web && node tests/desktop/smoke.js",
+    "test:desktop:packaged": "node tests/desktop/smoke.js --packaged",
+    "build": "node scripts/check-env.mjs && bun --cwd apps/web build",
+    "start": "bun --cwd apps/web start",
+    "env:check": "node scripts/check-env.mjs",
+    "env:check:local": "node scripts/check-env.mjs --target=local",
+    "env:check:vercel-prod": "node scripts/check-env.mjs --target=vercel-production",
+    "env:check:vercel-prod-local": "node scripts/check-env.mjs --target=vercel-production-local",
+    "test": "bun test tests/account-social.test.ts tests/client-state.test.ts tests/grupstudy-optimistic.test.ts tests/grupstudy-ux.test.ts tests/grupstudy_ux.test.js tests/music-player.test.js tests/room-policy.test.ts tests/sprite_data.test.js",
+    "test:py": "python3 -m unittest tests.test_focused_grid_parser tests.test_sprite_stabilizer -v",
+    "lint": "tsc --noEmit",
+    "convex:dev": "convex dev"
+  },
+  "build": {
+    "appId": "com.example.grupstudy",
+    "productName": "grupstudy",
+    "asar": true,
+    "directories": {
+      "output": "release",
+      "buildResources": "apps/desktop/electron/build"
+    },
+    "files": [
+      "apps/desktop/electron/**/*",
+      "apps/desktop/renderer/out/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "apps/desktop/electron/build/icon.icns",
+      "target": [
+        "dir",
+        "zip"
+      ]
+    },
+    "win": {
+      "target": [
+        "dir"
+      ]
+    },
+    "linux": {
+      "target": [
+        "dir"
+      ],
+      "category": "Office"
+    }
+  },
+  "dependencies": {
+    "@auth/core": "0.37.0",
+    "@convex-dev/auth": "^0.0.92",
+    "clsx": "^2.1.1",
+    "convex": "^1.38.0",
+    "lucide-react": "^0.468.0",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "electron": "^42.0.1",
+    "electron-builder": "^26.8.1",
+    "playwright": "^1.59.1",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2"
+  }
+}

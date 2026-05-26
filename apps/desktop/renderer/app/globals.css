@@ -1,0 +1,41 @@
+@import "../../../web/app/globals.css";
+
+html:has(body.pet-shell),
+body.pet-shell {
+  background: transparent !important;
+}
+
+body.pet-shell button:focus-visible {
+  outline: none;
+}
+
+.desktop-shell {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.desktop-shell::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 160px;
+  left: 86px;
+  z-index: 2147483647;
+  height: 42px;
+  -webkit-app-region: drag;
+}
+
+.desktop-shell button,
+.desktop-shell input,
+.desktop-shell textarea,
+.desktop-shell select,
+.desktop-shell a,
+.desktop-shell [role="button"] {
+  -webkit-app-region: no-drag;
+}
+
+.desktop-shell input,
+.desktop-shell textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}

@@ -1,0 +1,104 @@
+{
+  "name": "focused-grid-v4-magenta-offline",
+  "key": "offline",
+  "boilerplate": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/offline-boilerplate-v4-magenta-1024x1536.png",
+  "width": 1024,
+  "height": 1536,
+  "orientation": "portrait",
+  "columns": 2,
+  "rows": 3,
+  "frames": 6,
+  "gridColor": "#000000",
+  "backgroundColor": "#ff00ff",
+  "backgroundPattern": {
+    "type": "solid",
+    "color": "#ff00ff"
+  },
+  "gutterX": 2,
+  "gutterY": 3,
+  "outputFrameSize": [
+    511,
+    510
+  ],
+  "viewHint": "full-body slight isometric dimmed standing or seated-away view",
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "key": "offline",
+      "frame": 1,
+      "sourceCellBox": [
+        0,
+        0,
+        511,
+        510
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "key": "offline",
+      "frame": 2,
+      "sourceCellBox": [
+        513,
+        0,
+        1024,
+        510
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "key": "offline",
+      "frame": 3,
+      "sourceCellBox": [
+        0,
+        513,
+        511,
+        1023
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "key": "offline",
+      "frame": 4,
+      "sourceCellBox": [
+        513,
+        513,
+        1024,
+        1023
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "key": "offline",
+      "frame": 5,
+      "sourceCellBox": [
+        0,
+        1026,
+        511,
+        1536
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "key": "offline",
+      "frame": 6,
+      "sourceCellBox": [
+        513,
+        1026,
+        1024,
+        1536
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "key": "offline",
+      "frames": 6
+    }
+  ]
+}

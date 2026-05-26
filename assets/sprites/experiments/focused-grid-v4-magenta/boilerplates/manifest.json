@@ -1,0 +1,67 @@
+[
+  {
+    "key": "idle",
+    "boilerplate": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/idle-boilerplate-v4-magenta-1024x1536.png",
+    "coords": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/idle-boilerplate-v4-magenta-1024x1536.coords.json",
+    "frameSize": [
+      511,
+      510
+    ],
+    "sheetSize": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "key": "reading",
+    "boilerplate": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/reading-boilerplate-v4-magenta-1024x1536.png",
+    "coords": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/reading-boilerplate-v4-magenta-1024x1536.coords.json",
+    "frameSize": [
+      511,
+      510
+    ],
+    "sheetSize": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "key": "coding_work",
+    "boilerplate": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/coding_work-boilerplate-v4-magenta-1536x1024.png",
+    "coords": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/coding_work-boilerplate-v4-magenta-1536x1024.coords.json",
+    "frameSize": [
+      510,
+      511
+    ],
+    "sheetSize": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "key": "eating",
+    "boilerplate": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/eating-boilerplate-v4-magenta-1536x1024.png",
+    "coords": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/eating-boilerplate-v4-magenta-1536x1024.coords.json",
+    "frameSize": [
+      510,
+      511
+    ],
+    "sheetSize": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "key": "offline",
+    "boilerplate": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/offline-boilerplate-v4-magenta-1024x1536.png",
+    "coords": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/offline-boilerplate-v4-magenta-1024x1536.coords.json",
+    "frameSize": [
+      511,
+      510
+    ],
+    "sheetSize": [
+      1024,
+      1536
+    ]
+  }
+]

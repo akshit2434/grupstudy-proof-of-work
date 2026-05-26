@@ -1,0 +1,104 @@
+{
+  "name": "focused-grid-v4-magenta-eating",
+  "key": "eating",
+  "boilerplate": "assets/sprites/experiments/focused-grid-v4-magenta/boilerplates/eating-boilerplate-v4-magenta-1536x1024.png",
+  "width": 1536,
+  "height": 1024,
+  "orientation": "landscape",
+  "columns": 3,
+  "rows": 2,
+  "frames": 6,
+  "gridColor": "#000000",
+  "backgroundColor": "#ff00ff",
+  "backgroundPattern": {
+    "type": "solid",
+    "color": "#ff00ff"
+  },
+  "gutterX": 3,
+  "gutterY": 2,
+  "outputFrameSize": [
+    510,
+    511
+  ],
+  "viewHint": "seated slight isometric front-side table view",
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "key": "eating",
+      "frame": 1,
+      "sourceCellBox": [
+        0,
+        0,
+        510,
+        511
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "key": "eating",
+      "frame": 2,
+      "sourceCellBox": [
+        513,
+        0,
+        1023,
+        511
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "key": "eating",
+      "frame": 3,
+      "sourceCellBox": [
+        1026,
+        0,
+        1536,
+        511
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "key": "eating",
+      "frame": 4,
+      "sourceCellBox": [
+        0,
+        513,
+        510,
+        1024
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "key": "eating",
+      "frame": 5,
+      "sourceCellBox": [
+        513,
+        513,
+        1023,
+        1024
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "key": "eating",
+      "frame": 6,
+      "sourceCellBox": [
+        1026,
+        513,
+        1536,
+        1024
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "key": "eating",
+      "frames": 6
+    }
+  ]
+}

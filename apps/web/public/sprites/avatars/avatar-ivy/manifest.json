@@ -1,0 +1,63 @@
+{
+  "pack": "avatar-ivy",
+  "label": "Ivy",
+  "source": "generated-demo-pack",
+  "notes": "Sanitized proof-of-work sprite pack generated for the public repo.",
+  "animations": {
+    "idle": {
+      "frames": [
+        "public/sprites/avatars/avatar-ivy/frames/idle_01.png",
+        "public/sprites/avatars/avatar-ivy/frames/idle_02.png",
+        "public/sprites/avatars/avatar-ivy/frames/idle_03.png",
+        "public/sprites/avatars/avatar-ivy/frames/idle_04.png",
+        "public/sprites/avatars/avatar-ivy/frames/idle_05.png",
+        "public/sprites/avatars/avatar-ivy/frames/idle_06.png"
+      ],
+      "gif": "public/sprites/avatars/avatar-ivy/gifs/idle.gif"
+    },
+    "reading": {
+      "frames": [
+        "public/sprites/avatars/avatar-ivy/frames/reading_01.png",
+        "public/sprites/avatars/avatar-ivy/frames/reading_02.png",
+        "public/sprites/avatars/avatar-ivy/frames/reading_03.png",
+        "public/sprites/avatars/avatar-ivy/frames/reading_04.png",
+        "public/sprites/avatars/avatar-ivy/frames/reading_05.png",
+        "public/sprites/avatars/avatar-ivy/frames/reading_06.png"
+      ],
+      "gif": "public/sprites/avatars/avatar-ivy/gifs/reading.gif"
+    },
+    "coding_work": {
+      "frames": [
+        "public/sprites/avatars/avatar-ivy/frames/coding_work_01.png",
+        "public/sprites/avatars/avatar-ivy/frames/coding_work_02.png",
+        "public/sprites/avatars/avatar-ivy/frames/coding_work_03.png",
+        "public/sprites/avatars/avatar-ivy/frames/coding_work_04.png",
+        "public/sprites/avatars/avatar-ivy/frames/coding_work_05.png",
+        "public/sprites/avatars/avatar-ivy/frames/coding_work_06.png"
+      ],
+      "gif": "public/sprites/avatars/avatar-ivy/gifs/coding_work.gif"
+    },
+    "eating": {
+      "frames": [
+        "public/sprites/avatars/avatar-ivy/frames/eating_01.png",
+        "public/sprites/avatars/avatar-ivy/frames/eating_02.png",
+        "public/sprites/avatars/avatar-ivy/frames/eating_03.png",
+        "public/sprites/avatars/avatar-ivy/frames/eating_04.png",
+        "public/sprites/avatars/avatar-ivy/frames/eating_05.png",
+        "public/sprites/avatars/avatar-ivy/frames/eating_06.png"
+      ],
+      "gif": "public/sprites/avatars/avatar-ivy/gifs/eating.gif"
+    },
+    "offline": {
+      "frames": [
+        "public/sprites/avatars/avatar-ivy/frames/offline_01.png",
+        "public/sprites/avatars/avatar-ivy/frames/offline_02.png",
+        "public/sprites/avatars/avatar-ivy/frames/offline_03.png",
+        "public/sprites/avatars/avatar-ivy/frames/offline_04.png",
+        "public/sprites/avatars/avatar-ivy/frames/offline_05.png",
+        "public/sprites/avatars/avatar-ivy/frames/offline_06.png"
+      ],
+      "gif": "public/sprites/avatars/avatar-ivy/gifs/offline.gif"
+    }
+  }
+}
