@@ -4,7 +4,7 @@ import { PopoutCompanion } from "@/components/grupstudy/popout-companion";
 
 export const metadata: Metadata = {
   title: "grupstudy companion",
-  description: "A compact desktop companion window for live study presence.",
+  description: "A compact desktop companion for ambient room presence, timers, and status.",
 };
 
 export default function PopoutPage() {

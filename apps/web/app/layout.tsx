@@ -5,13 +5,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://example.com"),
   title: "grupstudy",
-  description: "Guest-first shared focus rooms with presence, timers, notes, and a tiny desktop companion.",
+  description: "Guest-first shared focus room with ambient presence, timers, notes, desktop companion pet, and a demo sprite pipeline.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "grupstudy",
-    description: "Guest-first shared focus rooms with presence, timers, notes, and a tiny desktop companion.",
+    description: "Guest-first shared focus room with ambient presence, timers, notes, desktop companion pet, and a demo sprite pipeline.",
     url: "/",
     siteName: "grupstudy",
     type: "website",
